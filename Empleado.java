@@ -5,14 +5,14 @@ public class Empleado{
 	protected String cedula;
 	protected int cantidadHijos;
 	
-    //Constructor para iniciar los datos basicos del empleado
+    //Constructor para iniciar los datos basicos 
 	public Empleado(String nombre, String apellido, String cedula, int cantidadHijos){
 		this.nombre = nombre;
 		this.apellido = apellido;
 		this.cedula = cedula;
 		this.cantidadHijos = cantidadHijos;
 	}
-	// Metodos para obtener cada dato del empleado
+	// Metodos para obtener cada dato 
 	public String getnombre(){
 		return nombre;
 	}
@@ -25,7 +25,7 @@ public class Empleado{
 	public int getcantidadHijos(){
 		return cantidadHijos;
 	}
-	// Metodo base para que cada tipo de empleado pueda calcular su sueldo
+	// Metodo base para calcular el sueldo
 	public double calcularSueldo(){
 		return 0.0;
 	}
