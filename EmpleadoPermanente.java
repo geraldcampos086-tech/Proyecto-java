@@ -1,14 +1,14 @@
-// Subclase para empleados permanentes con salario mensual fijo y bono por hijo
+// Empleado permanente con antigüedad y bono por hijos
 public class EmpleadoPermanente extends Empleado {
     private int antiguedad;
 
-    // Constructor con los datos base y los propios del empleado permanente
+    // Guarda los datos base y la antigüedad 
     public EmpleadoPermanente(String nombre, String apellido, String cedula, int cantidadHijos, int antiguedad) {
         super(nombre, apellido, cedula, cantidadHijos);
         this.antiguedad = antiguedad;
     }
 
-    // Calcula el sueldo sumando al salario base el bono por la cantidad de hijos
+    // Calcula sueldo base mas bono por hijos y antigüedad 
     public double calcularSueldo() {
         return 20000 + (cantidadHijos * 1000) + (antiguedad * 1000);
     }
